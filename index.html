@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name – Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'], mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'] },
+    colors: { moss: '#1F4D43', sea: '#2E8F7B', sun: '#F2B134', mist: '#EEF4F1', deep: '#0E1D1A' }
+  } }
+}
+</script>
+<style>
+  :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  html { scroll-padding-top: 5rem; }
+  body { background: #EEF4F1; }
+  @media (prefers-color-scheme: dark) { body { background: #0E1D1A; } }
+</style>
+</head>
+<body class="font-sans text-moss dark:text-mist antialiased">
+
+<header class="sticky top-0 z-10 bg-mist/90 dark:bg-deep/90 backdrop-blur border-b border-moss/10 dark:border-mist/10">
+  <nav class="max-w-5xl mx-auto px-5 h-14 flex items-center justify-between">
+    <a href="#top" class="font-display font-extrabold text-lg">YN.dev</a>
+    <div class="flex gap-5 text-sm font-medium">
+      <a href="#skills" class="hover:text-sea">Skills</a>
+      <a href="#projects" class="hover:text-sea">Projects</a>
+      <a href="#contact" class="hover:text-sea">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top" class="max-w-5xl mx-auto px-5">
+
+  <section class="py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl leading-tight">I build fast, clean websites with React.</h1>
+      <p class="mt-5 text-lg max-w-md opacity-80">Diploma in Computer Science &amp; Technology student, learning in public and looking for my first remote web development role.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#projects" class="px-5 py-3 rounded-lg bg-moss text-mist dark:bg-sun dark:text-deep font-semibold hover:opacity-90">See my work</a>
+        <a href="#contact" class="px-5 py-3 rounded-lg border-2 border-moss dark:border-mist font-semibold hover:bg-moss/10 dark:hover:bg-mist/10">Get in touch</a>
+      </div>
+    </div>
+    <pre class="font-mono text-sm leading-7 rounded-2xl bg-moss text-mist p-6 overflow-x-auto shadow-lg"><code><span class="text-sun">const</span> developer = {
+  name: <span class="text-emerald-300">"Your Name"</span>,
+  stack: [<span class="text-emerald-300">"HTML"</span>, <span class="text-emerald-300">"Tailwind"</span>, <span class="text-emerald-300">"React"</span>],
+  learning: <span class="text-emerald-300">"Next.js"</span>,
+  goal: <span class="text-emerald-300">"remote job"</span>,
+  available: <span class="text-sun">true</span>
+};</code></pre>
+  </section>
+
+  <section id="skills" class="py-12">
+    <h2 class="font-display font-bold text-3xl">Skills</h2>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <span class="px-4 py-2 rounded-full bg-moss/10 dark:bg-mist/10 font-medium">HTML &amp; CSS</span>
+      <span class="px-4 py-2 rounded-full bg-moss/10 dark:bg-mist/10 font-medium">Tailwind CSS</span>
+      <span class="px-4 py-2 rounded-full bg-moss/10 dark:bg-mist/10 font-medium">JavaScript</span>
+      <span class="px-4 py-2 rounded-full bg-moss/10 dark:bg-mist/10 font-medium">React</span>
+      <span class="px-4 py-2 rounded-full bg-moss/10 dark:bg-mist/10 font-medium">Git &amp; GitHub</span>
+      <span class="px-4 py-2 rounded-full bg-moss/10 dark:bg-mist/10 font-medium">IT Support</span>
+    </div>
+  </section>
+
+  <section id="projects" class="py-12">
+    <h2 class="font-display font-bold text-3xl">Projects</h2>
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <article class="rounded-2xl border border-moss/20 dark:border-mist/20 p-6">
+        <h3 class="font-display font-bold text-xl">Workout Tracker</h3>
+        <p class="mt-2 opacity-80">A gym app where you browse exercises and build your own weekly plan.</p>
+        <p class="mt-4 font-mono text-xs text-sea">Next.js · Tailwind</p>
+      </article>
+      <article class="rounded-2xl border border-moss/20 dark:border-mist/20 p-6">
+        <h3 class="font-display font-bold text-xl">Market Price Board</h3>
+        <p class="mt-2 opacity-80">A login-protected app for checking daily bazaar prices.</p>
+        <p class="mt-4 font-mono text-xs text-sea">Next.js · MongoDB</p>
+      </article>
+      <article class="rounded-2xl border border-dashed border-moss/40 dark:border-mist/40 p-6 flex items-center">
+        <p class="opacity-70">Your next project goes here. Replace the text and add a link.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="py-12 mb-10">
+    <div class="rounded-2xl bg-moss text-mist p-8 md:p-12">
+      <h2 class="font-display font-bold text-3xl">Let’s work together</h2>
+      <p class="mt-3 max-w-md opacity-90">Open to remote web development roles and freelance projects.</p>
+      <a href="mailto:you@example.com" class="inline-block mt-6 px-5 py-3 rounded-lg bg-sun text-deep font-semibold hover:opacity-90">you@example.com</a>
+    </div>
+  </section>
+</main>
+
+<footer class="text-center text-sm opacity-60 pb-8">© 2026 Your Name</footer>
+</body>
+</html>
